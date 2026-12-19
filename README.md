@@ -1,90 +1,109 @@
-<h1 align="center">Hi 👋, I'm TyTy</h1>
+<h1 align="center">Hi, I'm TyTy <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" /></h1>
 
-<h3 align="center">
-Frontend Developer passionate about building modern, responsive, and scalable web applications.
-</h3>
+<h3 align="center">Full-stack developer building practical, secure, and scalable web applications.</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tyty&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+  <a href="https://github.com/Ty-Tyy">
+    <img src="https://img.shields.io/badge/GitHub-Ty--Tyy-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+  </a>
+  <a href="mailto:chhaytyty12@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Ty-Tyy&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
 </p>
 
----
+<p align="center">
+  I turn ideas into responsive interfaces and reliable backend systems, with a strong interest in clean architecture, security, and developer experience.
+</p>
 
-##  About Me
+## About Me
 
--  Full Stack Developer focused on modern web applications
--  Currently building a private Loan Management System
--  Developed a cloud-native School Billing System as my thesis project
--  Currently learning Vue.js, NestJS, and software architecture
--  Interested in security, scalable backend systems, and intuitive user interfaces
+- Full-stack developer focused on modern, maintainable web applications
+- Building a private loan management system
+- Developing a cloud-native school billing platform for my undergraduate thesis
+- Currently learning **Vue.js, NestJS, and software architecture**
+- Interested in **application security, scalable backend systems, and accessible UI design**
 
----
-
-## 🛠 Tech Stack
+## Tech Stack
 
 ### Frontend
+
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,vue,vuetify,tailwind,bootstrap" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,vue,vuetify,tailwind,bootstrap" alt="Frontend technologies" />
 </p>
 
 ### Backend
+
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,java,spring" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,java,spring" alt="Backend technologies" />
 </p>
 
-### Database
+### Databases & Cloud
+
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,cloudflare" alt="Databases and cloud technologies" />
 </p>
 
 ### Tools
+
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,figma,postman,photoshop,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,figma,postman,photoshop,vscode" alt="Development tools" />
 </p>
 
----
+## Featured Project
 
-##  Featured Project
+### School Billing System — Thesis Project
 
-### School Billing System (Thesis Project)
+A cloud-native, multi-tenant billing platform designed for educational institutions to manage billing, payments, and financial records. The project emphasizes security, scalability, accessibility, and financial clarity.
 
-A cloud-native, multi-tenant billing platform developed as my undergraduate thesis. The application helps educational institutions manage billing, payments, and financial records with a strong focus on security, scalability, and usability.
+**Key highlights**
 
-**Highlights**
-
--  Built a secure authentication system with HttpOnly cookies, JWT rotation, MFA (TOTP), and session management
--  Implemented multi-tenant architecture with school-level data isolation and role-based access control
--  Protected against common web security risks including IDOR through backend authorization and ownership validation
--  Deployed on Cloudflare Workers and Pages for edge performance with D1, KV, and R2 services
--  Developed a responsive interface following an editorial design system focused on accessibility and financial clarity
--  Designed a scalable REST API with full TypeScript support, Zod validation, and Drizzle ORM
+- Built secure authentication with HttpOnly cookies, JWT rotation, MFA (TOTP), and session management
+- Designed a multi-tenant architecture with school-level data isolation and role-based access control
+- Prevented common authorization issues with backend ownership validation and IDOR protection
+- Deployed to Cloudflare Workers and Pages using D1, KV, and R2
+- Created a responsive interface with an editorial design system focused on usability and accessibility
+- Designed a typed REST API with Zod validation and Drizzle ORM
 
 **Tech Stack**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=vue,ts,nodejs,tailwind,postgres,cloudflare" />
+  <img src="https://skillicons.dev/icons?i=vue,ts,nodejs,tailwind,postgres,cloudflare" alt="School Billing System technologies" />
 </p>
 
-**Technologies**
-
-`Vue 3` • `TypeScript` • `Hono` • `Cloudflare Workers` • `Cloudflare D1` • `Drizzle ORM` • `Pinia` • `TanStack Query` • `Tailwind CSS` • `Zod`
-
- **About This Project:** https://school-billing-api.system-codex.workers.dev
- 
- **Repository:** https://github.com/Team-Year-4/school_billing
-
----
-
-##  Contact
+`Vue 3` • `TypeScript` • `Hono` • `Cloudflare Workers` • `D1` • `Drizzle ORM` • `Pinia` • `TanStack Query` • `Tailwind CSS` • `Zod`
 
 <p>
-  <a href="mailto:chhaytyty12@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" />
+  <a href="https://school-billing-api.system-codex.workers.dev">
+    <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Live demo" />
+  </a>
+  <a href="https://github.com/Team-Year-4/school_billing">
+    <img src="https://img.shields.io/badge/Repository-View%20Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source repository" />
   </a>
 </p>
 
----
+## GitHub Activity
 
 <p align="center">
-  <i>"Keep learning, keep building."</i>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ty-Tyy&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ty-Tyy&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Ty-Tyy&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+## Let's Connect
+
+<p align="center">
+  <a href="mailto:chhaytyty12@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" alt="Email" />
+  </a>
+  <a href="https://github.com/Ty-Tyy">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Keep learning. Keep building. Build things that matter.</i>
 </p>
